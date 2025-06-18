@@ -1,0 +1,255 @@
+body {
+  font-family: -apple-system, "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  padding: 12px 16px;
+  background: #2c3e50;
+  color: white;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+main {
+  flex: 1;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#helpBlock {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 13px;
+  color: #333;
+}
+
+#helpBlock summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#helpBlock ol {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+
+#helpBlock li {
+  margin-bottom: 4px;
+}
+
+#dropzone {
+  border: 2px dashed #999;
+  border-radius: 8px;
+  padding: 32px;
+  text-align: center;
+  color: #555;
+}
+
+#selectedFile {
+  font-size: 14px;
+  color: #333;
+}
+
+#selectedFileList {
+  margin: 4px 0 0;
+  padding-left: 18px;
+  max-height: 90px;
+  overflow-y: auto;
+}
+
+#batchResultsBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#batchResultsInfo {
+  font-weight: bold;
+}
+
+#batchResultsTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+#batchResultsTable th, #batchResultsTable td {
+  border: 1px solid #ddd;
+  padding: 6px 8px;
+  text-align: left;
+}
+
+#batchResultsTable th {
+  background: #f3f3f3;
+}
+
+#batchResultsTable .row-ok {
+  color: #1e8449;
+}
+
+#batchResultsTable .row-error {
+  color: #c0392b;
+}
+
+#actions {
+  display: flex;
+  gap: 24px;
+}
+
+.action-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.action-title {
+  font-weight: bold;
+}
+
+#settingsBlock {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.settings-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.settings-row input[type="number"] {
+  width: 70px;
+}
+
+.sheet-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  max-height: 160px;
+  overflow-y: auto;
+  padding-top: 6px;
+}
+
+.sheet-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+#previewBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#previewInfo {
+  font-weight: bold;
+}
+
+#statsBlock {
+  font-size: 13px;
+  color: #444;
+  background: #f7f7f7;
+  border-radius: 6px;
+  padding: 8px 12px;
+}
+
+#statsBlock .top-subjects {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}
+
+#previewTableWrapper {
+  max-height: 320px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+}
+
+#previewTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+#previewTable th, #previewTable td {
+  border: 1px solid #ddd;
+  padding: 6px 8px;
+  text-align: left;
+  vertical-align: top;
+}
+
+#previewTable th {
+  background: #f3f3f3;
+  position: sticky;
+  top: 0;
+}
+
+#previewTable td:last-child {
+  white-space: pre-line;
+}
+
+.preview-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.png-export-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+  font-size: 13px;
+}
+
+.png-export-row select {
+  flex: 1;
+  max-width: 280px;
+}
+
+#status {
+  font-size: 14px;
+  white-space: pre-wrap;
+}
+
+#status.error {
+  color: #c0392b;
+}
+
+#status.success {
+  color: #1e8449;
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  padding: 10px 16px;
+  border-top: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.credit {
+  color: #999;
+  font-size: 12px;
+}

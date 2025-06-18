@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environment - never commit this, just `pip install -r requirements.txt`
+.venv/
+
+# PyInstaller build/output (keep build/app.spec, ignore everything generated)
+dist/
+build/*
+!build/app.spec
+
+# OS noise
+.DS_Store
+Thumbs.db

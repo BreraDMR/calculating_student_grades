@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Звіти КМП</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Звіти КМП</h1>
+  </header>
+
+  <main>
+    <details id="helpBlock">
+      <summary>Інструкція - як користуватись</summary>
+      <ol>
+        <li>Перетягніть xlsx-файл(и) у поле нижче, або натисніть «Обрати файл(и)...». Можна обрати декілька файлів одразу для пакетної обробки.</li>
+        <li>У «Налаштуваннях аналізу» перевірте, які листи враховувати (зведені/службові листи вимкнені за замовчуванням), і проходний бал (за замовчуванням 3).</li>
+        <li>Натисніть потрібну кнопку: «Борги» або «Погані оцінки», «У цей же файл» або «У новий файл».</li>
+        <li>Якщо обрано один файл - з'явиться перегляд знайдених рядків. Перевірте і натисніть «Підтвердити та зберегти» (або «Скасувати», якщо щось не так). При записі «у цей же файл» автоматично створюється резервна копія оригіналу поруч.</li>
+        <li>Якщо обрано декілька файлів - дія застосовується одразу до всіх, без перегляду по кожному; результат по кожному файлу покажеться у таблиці нижче.</li>
+        <li>У перегляді можна обрати одного студента і натиснути «Експортувати PNG» - вийде окрема картинка тільки з його даними, зручно надсилати батькам без усієї книги/класу.</li>
+        <li>Кнопка «Закрити» (або хрестик вікна) повністю завершує застосунок.</li>
+      </ol>
+    </details>
+
+    <div id="dropzone" ondragover="event.preventDefault()" ondragenter="event.preventDefault()">
+      <p id="dropzoneText">Перетягніть сюди один або декілька xlsx-файлів, або</p>
+      <button id="chooseFileBtn">Обрати файл(и)...</button>
+    </div>
+
+    <div id="selectedFile" class="hidden">
+      <div id="selectedFileSummary"></div>
+      <ul id="selectedFileList"></ul>
+    </div>
+
+    <div id="settingsBlock" class="hidden">
+      <details open>
+        <summary>Налаштування аналізу</summary>
+        <div class="settings-row">
+          <label for="thresholdInput">Проходний бал (нижче нього — борг/погана оцінка):</label>
+          <input type="number" id="thresholdInput" value="3" step="0.1" min="0">
+        </div>
+        <div id="sheetList" class="sheet-list"></div>
+      </details>
+    </div>
+
+    <div id="actions" class="hidden">
+      <div class="action-group">
+        <span class="action-title">Борги</span>
+        <button data-report="debts" data-destination="same">У цей же файл</button>
+        <button data-report="debts" data-destination="new">У новий файл</button>
+      </div>
+      <div class="action-group">
+        <span class="action-title">Погані оцінки</span>
+        <button data-report="grades" data-destination="same">У цей же файл</button>
+        <button data-report="grades" data-destination="new">У новий файл</button>
+      </div>
+    </div>
+
+    <div id="previewBlock" class="hidden">
+      <div id="previewInfo"></div>
+      <div id="statsBlock"></div>
+      <div id="previewTableWrapper">
+        <table id="previewTable"></table>
+      </div>
+      <div class="preview-buttons">
+        <button id="confirmBtn">Підтвердити та зберегти</button>
+        <button id="cancelBtn">Скасувати</button>
+      </div>
+
+      <div class="png-export-row">
+        <label for="studentSelect">Версія для одного учня (PNG, для батьків):</label>
+        <select id="studentSelect"></select>
+        <button id="exportPngBtn">Експортувати PNG</button>
+      </div>
+    </div>
+
+    <div id="batchResultsBlock" class="hidden">
+      <div id="batchResultsInfo"></div>
+      <table id="batchResultsTable"></table>
+    </div>
+
+    <div id="status"></div>
+  </main>
+
+  <footer>
+    <button id="closeBtn">Закрити</button>
+    <span class="credit">Powered by Damir &amp; Khutornyi</span>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
