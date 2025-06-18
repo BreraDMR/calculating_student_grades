@@ -61,6 +61,13 @@ the chosen action to every file at once, then shows a per-file result list
   as sheet names, headers in row 2, student names from row 5 down in column A.
   This matches a typical Google Classroom/Sheets export.
 
+## Try it with sample data
+
+`sample_data/КМП-22-2_9_anonymized.xlsx` is a real-world-shaped gradebook with
+all student and instructor names replaced by random fake ones (see
+`tools/anonymize_sample.py` for exactly how) — drag it into the app to see a
+full run without needing your own file first.
+
 ## Running from source (for developers)
 
 Commands run from the repository root, inside a virtual environment:
