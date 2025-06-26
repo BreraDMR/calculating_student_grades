@@ -1,6 +1,18 @@
-# Звіти КМП ("Grade Reports")
+<div align="center">
 
-*Read this in: [Українська](README.uk.md) | [Русский](README.ru.md)*
+# 📊 Звіти КМП — Grade Reports
+
+**A desktop app that scans a class gradebook (Excel) and builds debt / failing-grade reports in seconds — replacing a hand-pasted Excel VBA macro.**
+
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge)](requirements.txt)
+[![pywebview](https://img.shields.io/badge/pywebview-desktop%20GUI-2C2C2C?style=for-the-badge)](app.py)
+[![openpyxl](https://img.shields.io/badge/openpyxl-xlsx-1D6F42?style=for-the-badge)](core/)
+[![tests](https://img.shields.io/badge/pytest-7%2F7%20passing-brightgreen?style=for-the-badge)](tests/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
+
+<sub>📖 Read this in: <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a></sub>
+
+</div>
 
 A small desktop app that scans a class gradebook (an Excel file exported from
 Google Classroom/Sheets) and automatically builds two reports:
