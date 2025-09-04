@@ -83,3 +83,9 @@ python3 -m venv .venv
 
 Крос-компіляції немає: збірка на macOS дає застосунок для macOS, `.exe` збирається
 на Windows (див. `.github/workflows/build-windows.yml`).
+
+## Ліцензія
+
+Ліцензія [PolyForm Noncommercial 1.0.0](LICENSE) — безкоштовно для особистого,
+навчального та іншого некомерційного використання. Для комерційного
+використання потрібна окрема ліцензія: damir.brera.eb@gmail.com.

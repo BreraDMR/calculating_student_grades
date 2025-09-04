@@ -8,8 +8,7 @@
 [![pywebview](https://img.shields.io/badge/pywebview-desktop%20GUI-2C2C2C?style=for-the-badge)](app.py)
 [![openpyxl](https://img.shields.io/badge/openpyxl-xlsx-1D6F42?style=for-the-badge)](core/)
 [![tests](https://img.shields.io/badge/pytest-7%2F7%20passing-brightgreen?style=for-the-badge)](tests/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
-
+[![License: PolyForm NC](https://img.shields.io/badge/license-PolyForm%20Noncommercial-blue?style=for-the-badge)](LICENSE)
 <sub>📖 Read this in: <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a></sub>
 
 </div>
@@ -95,3 +94,9 @@ python3 -m venv .venv
 
 PyInstaller does not cross-compile: a macOS build gives a macOS app, the Windows
 `.exe` is built on Windows (see `.github/workflows/build-windows.yml`).
+
+## License
+
+Licensed under [PolyForm Noncommercial 1.0.0](LICENSE) — free for personal,
+educational, and other noncommercial use. Commercial use requires a separate
+license; contact damir.brera.eb@gmail.com.
